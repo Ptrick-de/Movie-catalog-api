@@ -1,4 +1,4 @@
-# 🎬 Movie Catalog API
+#  Movie Catalog API
 
 Esse projeto foi desenvolvido como forma de praticar meus conhecimentos em Java e Spring Boot, criando uma API REST simples para cadastro e gerenciamento de filmes.
 
@@ -6,7 +6,7 @@ O objetivo principal foi treinar a estruturação de uma aplicação back-end ut
 
 ---
 
-# 🚀 Tecnologias Utilizadas
+#  Tecnologias Utilizadas
 
 * Java 17
 * Spring Boot
@@ -18,17 +18,21 @@ O objetivo principal foi treinar a estruturação de uma aplicação back-end ut
 
 ---
 
-# 📌 Funcionalidades
+#  Funcionalidades
 
 ✅ Cadastro de filmes
+
 ✅ Listagem de filmes cadastrados
+
 ✅ Integração com banco MySQL
+
 ✅ API REST utilizando Spring Boot
+
 ✅ Organização do projeto em camadas
 
 ---
 
-# 📂 Estrutura do Projeto
+#  Estrutura do Projeto
 
 ```bash
 src/main/java/com/filmesonline/filmesonline
@@ -42,7 +46,7 @@ src/main/java/com/filmesonline/filmesonline
 
 ---
 
-# ⚙️ Como Executar o Projeto
+#  Como Executar o Projeto
 
 ## 1. Clonar o repositório
 
@@ -92,9 +96,9 @@ mvnw.cmd spring-boot:run
 
 ---
 
-# 📡 Endpoints
+#  Endpoints
 
-## 🔹 Listar filmes
+##  Listar filmes
 
 ```http
 GET /filmes
@@ -102,7 +106,7 @@ GET /filmes
 
 ---
 
-## 🔹 Cadastrar filme
+##  Cadastrar filme
 
 ```http
 POST /filmes
@@ -121,7 +125,7 @@ POST /filmes
 
 ---
 
-# 🛠️ Melhorias Futuras
+# Melhorias Futuras
 
 * Atualização de filmes
 * Exclusão de filmes
@@ -132,9 +136,9 @@ POST /filmes
 
 ---
 
-# 👨‍💻 Autor
+#  Autor
 
-Patrick Oliveira
+Patrick de Oliveira
 
 GitHub:
 [https://github.com/Ptrick-de](https://github.com/Ptrick-de)
